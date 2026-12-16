@@ -2,7 +2,7 @@ import React, { Component } from 'react'
 import { rhythm } from './../../utils/typography'
 
 import background from './background.jpg'
-import logo from './logo.png'
+import logo from './logo.svg'
 import 'typeface-montserrat'
 
 export default class Fullscreen extends Component {
