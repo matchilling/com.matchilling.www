@@ -9,8 +9,8 @@
       "component---src-pages-index-js-68c5e978e0d4f728ef44.js.map"
     ],
     "path---blog": [
-      "path---blog-e0e24152c83b1ff6bd3f.js",
-      "path---blog-e0e24152c83b1ff6bd3f.js.map"
+      "path---blog-85e44175f0d409a34dfc.js",
+      "path---blog-85e44175f0d409a34dfc.js.map"
     ],
     "path---": [
       "path----557518bd178906f8d58a.js",
@@ -68,18 +68,22 @@
       "path---comparison-of-machine-learning-methods-in-email-spam-detection-834893c3fbddb3db5edf.js",
       "path---comparison-of-machine-learning-methods-in-email-spam-detection-834893c3fbddb3db5edf.js.map"
     ],
+    "path---dont-be-a-meat-proxy": [
+      "path---dont-be-a-meat-proxy-a3dc91b72b9df91f218e.js",
+      "path---dont-be-a-meat-proxy-a3dc91b72b9df91f218e.js.map"
+    ],
     "component---src-pages-blog-js": [
-      "component---src-pages-blog-js-4d296d280c43303ce3cd.js",
-      "component---src-pages-blog-js-4d296d280c43303ce3cd.js.map"
+      "component---src-pages-blog-js-8af355e79165ce1e1b84.js",
+      "component---src-pages-blog-js-8af355e79165ce1e1b84.js.map"
     ],
     "path---setting-auto-generated-ids-manually-in-hibernate": [
       "path---setting-auto-generated-ids-manually-in-hibernate-4a5749a6ec4dd415cb35.js",
       "path---setting-auto-generated-ids-manually-in-hibernate-4a5749a6ec4dd415cb35.js.map"
     ],
     "app": [
-      "app-713b2d7f32d6d26ab1a3.js",
+      "app-88eab3ff14a5c2646a02.js",
       "build-js-styles.css",
-      "app-713b2d7f32d6d26ab1a3.js.map",
+      "app-88eab3ff14a5c2646a02.js.map",
       "build-js-styles.css.map"
     ],
     "path---new-beginnings": [

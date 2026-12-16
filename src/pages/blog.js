@@ -59,6 +59,7 @@ const top = (post, imgAlignLeft) => {
           height: `354px`,
           width: `354px`,
           backgroundSize: `cover`,
+          backgroundPosition: `center`,
           backgroundRepeat: `no-repeat`,
         }}
       />
